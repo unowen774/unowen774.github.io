@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI生成3Dモデルで動画を売れるか、規約を調べた記録 | unowen774</title>
+<meta name="description" content="AIで3Dキャラモデルを作り、撮影・編集して成人向け動画として販売する場合の、Hunyuan3D・Meshy・Tripoのライセンスと、DLsite・FANZA同人のAI生成物ルールを、公式の一次情報で確認した記録。2026年12月30日時点。">
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+    line-height: 1.9; margin: 0; padding: 2.5rem 1.25rem 4rem;
+    background: #fdfdfb; color: #1d1d1f;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { background: #161617; color: #e8e8e6; }
+    a { color: #7ab8ff; }
+    .date, footer { color: #9a9a96 !important; }
+    h2 { border-color: #3a3a3c !important; }
+    table { border-color: #3a3a3c !important; }
+    th, td { border-color: #3a3a3c !important; }
+  }
+  main { max-width: 680px; margin: 0 auto; }
+  .back { font-size: .9rem; margin-bottom: 2rem; display: block; }
+  a { color: #0b5cad; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1 { font-size: 1.45rem; line-height: 1.5; margin: 0 0 .4rem; }
+  .date { color: #6e6e6a; font-size: .9rem; margin: 0 0 2.2rem; }
+  h2 { font-size: 1.15rem; border-bottom: 1px solid #ddd; padding-bottom: .3rem; margin: 2.6rem 0 1rem; }
+  h3 { font-size: 1.02rem; margin: 2rem 0 .5rem; }
+  p { margin: 1rem 0; }
+  ul, ol { margin: .6rem 0 1rem; padding-left: 1.4rem; }
+  li { margin: .35rem 0; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .92rem; }
+  th, td { border: 1px solid #ddd; padding: .5rem .6rem; text-align: left; vertical-align: top; }
+  footer { margin-top: 3.5rem; font-size: .85rem; color: #6e6e6a; }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="index.html">← unowen774</a>
+
+  <h1>AI生成3Dモデルで動画を売れるか、規約を調べた記録</h1>
+  <p class="date">2026-12-30 の記録（この時点のスナップショット。規約は変わるので、販売直前の再確認が前提）</p>
+
+  <p>調べた利用形態は「AIで3Dキャラモデルを生成し、自分で撮影・編集して成人向け動画作品を作り、DLsite／FANZA同人で販売する」というもの。生成ツール3つと販売先2つについて、公式のライセンス・規約・お知らせを一次情報として確認した。これは規約文面の整理であり、法的助言ではない。</p>
+
+  <h2>結論</h2>
+
+  <table>
+    <tr><th>対象</th><th>判定</th><th>要点</th></tr>
+    <tr><td>Hunyuan3D 2.1／2.0</td><td>条件付き可</td><td>生成物の権利は利用者側。ただしEU・英国・韓国への頒布がライセンス外という地域制限が残る</td></tr>
+    <tr><td>Meshy AI</td><td>成人向けには不可</td><td>有料プランの商用権利は明確だが、公式ポリシーでポルノ素材の作成が禁止</td></tr>
+    <tr><td>Tripo AI</td><td>成人向けには不可</td><td>Meshyと同型。ポルノ／性的に露骨なコンテンツの生成が明文禁止</td></tr>
+    <tr><td>DLsite</td><td>条件付き可</td><td>「AI生成作品」区分の選択と、紹介文へのAI利用箇所の記載が必須</td></tr>
+    <tr><td>FANZA同人</td><td>未確認</td><td>クリエイター向け公式情報の直接確認が取れなかった（下記）</td></tr>
+  </table>
+
+  <p>この組み合わせで両立するのは、調べた範囲ではローカルで使えるHunyuan3Dだけだった。クラウド型の生成サービスは、商用利用の権利以前に、成人向け生成そのものが利用ポリシーで止まる。</p>
+
+  <h2>1. Hunyuan3D（条件付き可）</h2>
+  <p>一次情報：<a href="https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1/blob/main/LICENSE">Hunyuan3D 2.1 LICENSE</a>（Tencent Hunyuan 3D Community License）</p>
+  <ul>
+    <li><strong>生成物の権利</strong>：§6(d)「Tencent claims no rights in Outputs You generate」。Tencentは生成物に権利を主張せず、派生・改変は利用者所有（§6(a)）。ロイヤルティフリーで利用・複製・頒布・派生作成が許諾される（§2）</li>
+    <li><strong>売上閾値はない</strong>。あるのは§4のMAU条件だけで、リリース日時点で自社製品・サービスの月間アクティブユーザーが100万人を超える場合は、別途ライセンス申請が必要になる</li>
+    <li><strong>成人向けの明示禁止はない</strong>。利用ポリシー（Exhibit A、全20項目）にポルノ／成人向けを直接禁止する項目はなかった。関係し得るのは、法令違反の禁止（第2項）、未成年者の搾取・危害の禁止（第6項）、公的文脈では機械生成であることの明示（第12項）、他国・地域の社会倫理・道徳基準を尊重しない利用の禁止（第15項、解釈の幅が大きい）</li>
+    <li><strong>最大のリスクは地域制限</strong>：ライセンスの対象地域（Territory）はEU・英国・韓国を除く全世界で、§5(c)は生成物（Output）自体のTerritory外での利用・頒布も無許諾としている。DLsite／FANZAでこの3地域向けの販売を止められるかは、今回確認できなかった</li>
+    <li>配布時の条件（§3）として、Worksを第三者に渡す際のライセンスコピー提供やNotice添付がある。生成物だけを販売する形にどこまで及ぶかは条文の解釈問題として、ここでは断定しない</li>
+  </ul>
+
+  <h2>2. Meshy AI／Tripo AI（成人向けには不可）</h2>
+  <h3>Meshy AI</h3>
+  <p>一次情報：<a href="https://www.meshy.ai/terms-of-use">Terms of Use</a>、<a href="https://www.meshy.ai/acceptable-use-policy">Acceptable Use Policy</a></p>
+  <ul>
+    <li>有料プランでは利用者が生成物を所有する。無料プランはMeshy所有で、CC BY 4.0（クレジット必須）でライセンスされる</li>
+    <li>ただし利用ポリシーが「Pornographic material」の作成・アップロード・共有を禁止しているため、成人向けの生成には使えない</li>
+  </ul>
+  <h3>Tripo AI</h3>
+  <p>一次情報：<a href="https://www.tripo3d.ai/terms">Terms</a>、<a href="https://www.tripo3d.ai/acceptable-use-policy">Acceptable Use Policy</a></p>
+  <ul>
+    <li>有料プランでは生成物の権利が利用者に帰属し、収益化を含む商用利用が明記されている。無料プランの出力はデフォルト公開で、権利放棄／パブリックライセンス扱いになる</li>
+    <li>利用ポリシー§2に「Do not upload, generate or share pornographic or sexually explicit content.」と明記があり、成人向けの生成には使えない</li>
+  </ul>
+  <p>なお「性的でないモデルだけ生成し、成人向けの要素は後の工程で付ける」場合の扱いは、両社の公式文面に明示がなく未確認。</p>
+
+  <h2>3. DLsite（条件付き可）</h2>
+  <p>一次情報：<a href="https://info.eisys.co.jp/dlsite/bb3b0b976520e0fd?locale=default">DLsiteサービスインフォメーション「『AI生成作品』『AI一部利用』項目の新設につきまして」</a></p>
+  <ul>
+    <li>AIを利用した作品は、次の2点が必須条件として設定された上で販売される：①「AI生成作品」または「AI一部利用」の項目を選択すること、②作品紹介文にAI利用の程度・利用箇所を購入者に分かるよう記載すること。未設定の場合は登録見送りや販売一時停止があり得る</li>
+    <li>区分の定義：「AI生成作品」＝AI生成物をメインコンテンツとして利用している場合。「AI一部利用」＝背景など限定的な部分に留まる場合</li>
+    <li>この利用形態への当てはめ：キャラモデルは動画の主体そのものなので、撮影・編集を人間がやっていても「AI一部利用」ではなく<strong>「AI生成作品」が相当</strong>と読むのが公式定義に沿う。紹介文には「3DモデルはAI生成、モーション・撮影・編集は制作者」のように書くことになる</li>
+    <li>AI生成作品は「AI生成フロア」に集約して販売される運用が、2024年2月のエイシス発表とその報道で確認できる</li>
+  </ul>
+  <p>二次情報としての注意：サークル向けヘルプを引用する形で「AI生成作品は月3作品まで」「動画は1作品合計1時間まで」等の上限が各種まとめに載っているが、ヘルプ本文の直接確認は今回取れていない。販売前にサークルヘルプでの確認が必要。</p>
+
+  <h2>4. FANZA同人（未確認）</h2>
+  <ul>
+    <li>クリエイター向けの公式規約・ガイド、および公式ヘルプ「AIを使用した作品の区分について」の本文は、今回の調査では直接確認できなかった。したがって販売条件は<strong>未確認</strong>とする</li>
+    <li>報道で裏付けられる範囲：ITmedia AI＋（2025-06-24、運営元が告知の事実を認めた報道）によれば、登録時に「AI生成（主要要素）／AI一部利用（背景等）／AI補助」の3区分を設定する仕組みがあり、2025年夏以降「AI生成」作品はトップ・ランキング・検索等から外され、AIページでのみ表示される。販売自体の禁止ではない</li>
+    <li>この区分でも、キャラが主要要素の本件は「AI生成」相当の方向になる</li>
+  </ul>
+
+  <h2>残っている確認事項</h2>
+  <ul>
+    <li>DLsite／FANZAでEU・英国・韓国向けの販売を地域制限できるか（Hunyuan3Dの地域制限との整合）</li>
+    <li>FANZA同人のクリエイター向け公式条件（サークル登録後にログイン後の案内で確認する）</li>
+    <li>DLsiteのサークルヘルプ本文（月3作品・動画1時間等の上限の一次確認）</li>
+    <li>成人向け動画一般の表現規制（モザイク等）は今回の範囲では公式文面を確認していない</li>
+  </ul>
+
+  <p>総括すると、AIで何かを作って売ろうとする時に最初に詰まるのは、技術や価格ではなく「生成ツールのライセンスの地域制限」と「クラウドサービスの利用ポリシー」と「販売先の開示区分」だった。作り始める前にこの3点を一次情報で読むかどうかで、後から全部やり直すかどうかが決まる。</p>
+
+  <footer>unowen774.com</footer>
+</main>
+</body>
+</html>
